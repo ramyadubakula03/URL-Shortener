@@ -52,4 +52,4 @@ pip install -r requirements.txt
 4. Run Application
 python app.py
 
-**Demo**
+
